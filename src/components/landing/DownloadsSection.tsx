@@ -31,7 +31,7 @@ export default function DownloadsSection() {
         <div className="grid grid-cols-2 gap-6 max-[820px]:grid-cols-1">
           <AppDownloadCard
             androidUrl={brand.downloads.passenger.androidUrl}
-            badge="For Riders"
+            badge="For Passengers"
             description="For people booking a trip. Choose Passenger to request rides, verify pickup pins, and follow your route."
             highlights={[
               "Enter pickup and destination in seconds",
@@ -48,7 +48,7 @@ export default function DownloadsSection() {
             badge="For Drivers & Operators"
             description="For drivers and transport partners. Choose Partner to manage trips, pickups, and operations on the road."
             highlights={[
-              "Clear pickup pins and rider drop-off info",
+              "Clear pickup pins and passenger drop-off info",
               "Dedicated partner workflow on the road",
               "City eligibility and onboarding in-app",
             ]}
